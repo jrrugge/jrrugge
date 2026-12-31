@@ -1,6 +1,6 @@
 # John Rugge
 
-### Cloud DevOps Engineer | AWS · Azure · Terraform · GitHub Actions CI/CD · Docker
+### Cloud DevOps Engineer | AWS · Azure · Terraform · GitHub Actions CI/CD · Docker · Kubernetes
 
 London, UK · Open to Cloud DevOps Engineer and Cloud Architect roles
 
