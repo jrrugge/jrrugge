@@ -4,7 +4,7 @@
 
 London, UK · Open to Cloud DevOps Engineer and Cloud Architect roles
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-John%20Rugge-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jrugge-/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-John%20Rugge-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jrugge/)
 
 ---
 
@@ -25,11 +25,12 @@ London, UK · Open to Cloud DevOps Engineer and Cloud Architect roles
 | [Landing Zone & Hub-and-Spoke Network](https://github.com/jrrugge/landing_zone_and_hub_spoke_network) | Four-account AWS network that keeps Prod and Dev apart. Every change is scanned for secrets and misconfigurations, planned, and approved before it is applied, using OIDC (no stored credentials) | Terraform · AWS Transit Gateway · GitHub Actions · Trivy · Gitleaks |
 | [Smart Lead on ECS Fargate](https://github.com/jrrugge/smartlead-ecs) | Containerised app with blue/green releases to dev, then prod after approval, and automatic rollback. Tested by deploying faults on purpose | Terraform · ECS Fargate · RDS · GitHub Actions |
 | [Smart Lead on EC2 with Auto Scaling](https://github.com/jrrugge/smartlead-ec2-asg) | Three-tier app that replaces a failed server by itself, with a private database, a web application firewall and no SSH | Terraform · EC2 Auto Scaling · RDS · WAF |
+| [Infrastructure as Code with Terraform](https://github.com/jrrugge/lab04-terraform-azure-network) | Azure network built from code, then changed safely while running, with the plan reviewed before every apply | Terraform · Azure Virtual Network · NSGs |
 | [Modernize to PaaS & Secure Secrets](https://github.com/jrrugge/lab03-Modernize-to-SQL-PaaS) | Self-managed database replaced with Azure SQL Database, and its password secured with Key Vault, a managed identity and least-privilege RBAC | Azure SQL · Key Vault · Managed Identity · Azure Monitor |
 | [Secure 2-Tier Web Application](https://github.com/jrrugge/lab02-secure-2-tier-web-application) | Public web server with a private database server, kept apart by subnets and firewall rules | Azure Virtual Network · NSGs · Linux |
 | [Static Website on Blob Storage](https://github.com/jrrugge/azure-static-website-lab) | Public website served over HTTPS, with no server to build, patch or pay for | Azure Blob Storage · HTML |
 
-More projects are on the way, including Terraform on Azure, cloud governance and an AWS to Azure migration.
+More projects are on the way, including cloud governance and an AWS to Azure migration.
 
 ---
 
